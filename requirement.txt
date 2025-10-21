@@ -1,0 +1,17 @@
+# Port Scanner Requirements
+# No external dependencies required for basic functionality
+
+# The following are standard Python libraries that come with Python:
+# - socket
+# - threading
+# - time
+# - datetime
+# - sys
+# - re
+
+# Optional: For enhanced features (if you extend the code later)
+# python-nmap==0.7.1
+# scapy==2.4.5
+# requests==2.31.0
+
+# This project works with Python 3.6+
